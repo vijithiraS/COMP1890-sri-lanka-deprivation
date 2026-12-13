@@ -1,0 +1,702 @@
+{
+ "n_dsd": 331,
+ "invalid_fixed": 0,
+ "missing": {
+  "no_electricity": 0,
+  "unimproved_toilet": 0,
+  "unsafe_water": 0,
+  "firewood": 0,
+  "poor_floor": 0,
+  "poor_wall": 0,
+  "poor_roof": 0,
+  "no_schooling": 4,
+  "al_plus": 4,
+  "unemployment": 5
+ },
+ "pca_var_explained": [
+  56.7,
+  19.7,
+  9.3
+ ],
+ "pca_loadings": {
+  "no_electricity": 0.468,
+  "unimproved_toilet": 0.448,
+  "unsafe_water": 0.148,
+  "firewood": 0.267,
+  "poor_floor": 0.392,
+  "poor_wall": 0.442,
+  "poor_roof": 0.372
+ },
+ "cronbach_alpha_std": 0.854,
+ "desc": {
+  "no_electricity": {
+   "count": 331.0,
+   "mean": 19.77,
+   "std": 19.6,
+   "min": 0.61,
+   "25%": 7.29,
+   "50%": 13.22,
+   "75%": 24.08,
+   "max": 99.9
+  },
+  "unimproved_toilet": {
+   "count": 331.0,
+   "mean": 6.21,
+   "std": 7.38,
+   "min": 0.14,
+   "25%": 1.81,
+   "50%": 3.85,
+   "75%": 7.47,
+   "max": 57.48
+  },
+  "unsafe_water": {
+   "count": 331.0,
+   "mean": 10.38,
+   "std": 11.29,
+   "min": 0.0,
+   "25%": 2.58,
+   "50%": 5.96,
+   "75%": 13.77,
+   "max": 58.19
+  },
+  "firewood": {
+   "count": 331.0,
+   "mean": 86.56,
+   "std": 18.27,
+   "min": 4.12,
+   "25%": 84.53,
+   "50%": 94.06,
+   "75%": 96.85,
+   "max": 99.23
+  },
+  "poor_floor": {
+   "count": 331.0,
+   "mean": 11.25,
+   "std": 8.42,
+   "min": 0.31,
+   "25%": 4.75,
+   "50%": 9.67,
+   "75%": 15.99,
+   "max": 42.55
+  },
+  "poor_wall": {
+   "count": 331.0,
+   "mean": 10.79,
+   "std": 10.71,
+   "min": 0.99,
+   "25%": 5.21,
+   "50%": 7.74,
+   "75%": 11.7,
+   "max": 73.76
+  },
+  "poor_roof": {
+   "count": 331.0,
+   "mean": 3.64,
+   "std": 5.7,
+   "min": 0.04,
+   "25%": 0.42,
+   "50%": 1.18,
+   "75%": 4.62,
+   "max": 44.3
+  },
+  "no_schooling": {
+   "count": 327.0,
+   "mean": 4.28,
+   "std": 2.37,
+   "min": 0.71,
+   "25%": 2.64,
+   "50%": 3.68,
+   "75%": 5.44,
+   "max": 14.54
+  },
+  "al_plus": {
+   "count": 327.0,
+   "mean": 12.48,
+   "std": 5.66,
+   "min": 1.2,
+   "25%": 8.45,
+   "50%": 11.42,
+   "75%": 15.2,
+   "max": 36.77
+  },
+  "unemployment": {
+   "count": 326.0,
+   "mean": 7.2,
+   "std": 3.14,
+   "min": 2.77,
+   "25%": 5.14,
+   "50%": 6.56,
+   "75%": 8.33,
+   "max": 31.01
+  },
+  "age60plus": {
+   "count": 331.0,
+   "mean": 11.73,
+   "std": 2.9,
+   "min": 4.37,
+   "25%": 9.36,
+   "50%": 12.34,
+   "75%": 13.99,
+   "max": 17.19
+  },
+  "ln_density": {
+   "count": 331.0,
+   "mean": 5.9,
+   "std": 1.33,
+   "min": 2.39,
+   "25%": 5.04,
+   "50%": 5.94,
+   "75%": 6.62,
+   "max": 9.7
+  },
+  "dist_colombo_km": {
+   "count": 331.0,
+   "mean": 132.83,
+   "std": 75.06,
+   "min": 1.99,
+   "25%": 80.1,
+   "50%": 121.37,
+   "75%": 188.78,
+   "max": 321.1
+  }
+ },
+ "ldi_by_province": {
+  "Northern": 1.61,
+  "Uva": 0.31,
+  "Eastern": 0.18,
+  "North Central": 0.01,
+  "North Western": -0.04,
+  "Sabaragamuwa": -0.09,
+  "Central": -0.15,
+  "Southern": -0.46,
+  "Western": -0.99
+ },
+ "top10": [
+  [
+   "Vadamaradchi East",
+   "Jaffna",
+   4.96
+  ],
+  [
+   "Puthukkudiyiruppu",
+   "Mullaitivu",
+   4.44
+  ],
+  [
+   "Manthai East",
+   "Mullaitivu",
+   3.97
+  ],
+  [
+   "Pachchilaipalli",
+   "Kilinochchi",
+   3.68
+  ],
+  [
+   "Poonakary",
+   "Kilinochchi",
+   3.47
+  ],
+  [
+   "Oddusuddan",
+   "Mullaitivu",
+   3.42
+  ],
+  [
+   "Kandavalai",
+   "Kilinochchi",
+   3.38
+  ],
+  [
+   "Manmunai West",
+   "Batticaloa",
+   3.28
+  ],
+  [
+   "Thunukkai",
+   "Mullaitivu",
+   3.26
+  ],
+  [
+   "Vavuniya North",
+   "Vavuniya",
+   3.2
+  ]
+ ],
+ "bottom5": [
+  [
+   "Dehiwala",
+   "Colombo",
+   -1.61
+  ],
+  [
+   "Thimbirigasyaya",
+   "Colombo",
+   -1.58
+  ],
+  [
+   "Sri Jayawardanapura Kotte",
+   "Colombo",
+   -1.51
+  ],
+  [
+   "Maharagama",
+   "Colombo",
+   -1.48
+  ],
+  [
+   "Colombo",
+   "Colombo",
+   -1.46
+  ]
+ ],
+ "kruskal_province": [
+  140.7,
+  1.7268275739426332e-26
+ ],
+ "queen_components": 4,
+ "fuzzy_components": 4,
+ "fuzzy_islands": [
+  "Karainagar",
+  "Delft"
+ ],
+ "manual_links": [
+  [
+   "Karainagar",
+   "Valikamam West (Chankanai)"
+  ]
+ ],
+ "final_components": 1,
+ "w_mean_neigh": 5.49,
+ "w_min_neigh": 1,
+ "w_max_neigh": 11,
+ "imputed_dsd": [
+  [
+   "Valikamam North (Tellipallai)",
+   "Jaffna"
+  ],
+  [
+   "Vadamaradchi South-West (Karaveddy)",
+   "Jaffna"
+  ],
+  [
+   "Nanattan",
+   "Mannar"
+  ],
+  [
+   "Kalmunai Tamil Division",
+   "Ampara"
+  ],
+  [
+   "Uva Paranagama",
+   "Badulla"
+  ]
+ ],
+ "moran_ldi": [
+  0.694,
+  0.001,
+  20.79
+ ],
+ "moran_no_electricity": [
+  0.726,
+  0.001,
+  21.19
+ ],
+ "moran_unimproved_toilet": [
+  0.553,
+  0.001,
+  16.99
+ ],
+ "moran_unsafe_water": [
+  0.625,
+  0.001,
+  18.44
+ ],
+ "moran_firewood": [
+  0.702,
+  0.001,
+  20.25
+ ],
+ "moran_poor_floor": [
+  0.685,
+  0.001,
+  19.98
+ ],
+ "moran_poor_wall": [
+  0.667,
+  0.001,
+  19.73
+ ],
+ "moran_poor_roof": [
+  0.657,
+  0.001,
+  19.95
+ ],
+ "moran_ldi_knn6": [
+  0.652,
+  0.001
+ ],
+ "lisa_counts": {
+  "Not significant": 224,
+  "Low-Low (coldspot)": 66,
+  "High-High (hotspot)": 37,
+  "Low-High": 4
+ },
+ "hot_by_district": {
+  "Mullaitivu": 6,
+  "Mannar": 4,
+  "Kilinochchi": 4,
+  "Batticaloa": 4,
+  "Ampara": 4,
+  "Anuradhapura": 3,
+  "Moneragala": 3,
+  "Jaffna": 2,
+  "Vavuniya": 2,
+  "Trincomalee": 2,
+  "Polonnaruwa": 2,
+  "Puttalam": 1
+ },
+ "hot_by_province": {
+  "Northern": 18,
+  "Eastern": 10,
+  "North Central": 5,
+  "Uva": 3,
+  "North Western": 1
+ },
+ "cold_by_district": {
+  "Colombo": 13,
+  "Gampaha": 12,
+  "Galle": 10,
+  "Kalutara": 9,
+  "Matara": 6,
+  "Kandy": 5,
+  "Ampara": 5,
+  "Puttalam": 3,
+  "Kurunegala": 1,
+  "Ratnapura": 1,
+  "Kegalle": 1
+ },
+ "lisa_hot_p01": 20,
+ "vif": {
+  "no_schooling": 1.18,
+  "unemployment": 1.47,
+  "age60plus": 1.96,
+  "ln_density": 1.37,
+  "north_east": 2.05
+ },
+ "ols": {
+  "coef": {
+   "CONSTANT": [
+    2.687,
+    11.09,
+    1.8952583723722964e-24
+   ],
+   "no_schooling": [
+    0.011,
+    0.73,
+    0.46675657509261875
+   ],
+   "unemployment": [
+    0.019,
+    1.49,
+    0.13753229712274398
+   ],
+   "age60plus": [
+    0.008,
+    0.53,
+    0.5981093516363247
+   ],
+   "ln_density": [
+    -0.528,
+    -18.15,
+    2.4484760805434198e-51
+   ],
+   "north_east": [
+    0.623,
+    5.64,
+    3.610245979514381e-08
+   ]
+  },
+  "r2": 0.648,
+  "adj_r2": 0.643,
+  "aic": 605.7,
+  "jb_p": 2.3161943210751566e-222,
+  "bp_p": 5.977109901138021e-69,
+  "moran_res": [
+   0.56,
+   1.6778314124082147e-65
+  ],
+  "lm_lag": [
+   152.44,
+   5.067091071496172e-35
+  ],
+  "lm_err": [
+   263.76,
+   2.6044202432958933e-59
+  ],
+  "rlm_lag": [
+   1.12,
+   0.29017087935763697
+  ],
+  "rlm_err": [
+   112.43,
+   2.8746963229163395e-26
+  ]
+ },
+ "ml_lag": {
+  "coef": {
+   "CONSTANT": [
+    1.362,
+    5.93,
+    2.9930548072418893e-09
+   ],
+   "no_schooling": [
+    0.016,
+    1.32,
+    0.18826148083527405
+   ],
+   "unemployment": [
+    0.017,
+    1.74,
+    0.08170153802102022
+   ],
+   "age60plus": [
+    0.022,
+    1.71,
+    0.08649786145611743
+   ],
+   "ln_density": [
+    -0.317,
+    -10.4,
+    2.5246628312191345e-25
+   ],
+   "north_east": [
+    0.244,
+    2.74,
+    0.006064072572019547
+   ],
+   "W_LDI": [
+    0.59,
+    13.12,
+    2.437543568600256e-39
+   ]
+  },
+  "pr2": 0.78,
+  "aic": 479.5
+ },
+ "ml_err": {
+  "coef": {
+   "CONSTANT": [
+    3.593,
+    10.28,
+    8.59420619513605e-25
+   ],
+   "no_schooling": [
+    0.05,
+    3.11,
+    0.0018957194659232819
+   ],
+   "unemployment": [
+    0.026,
+    2.99,
+    0.0027454783843774257
+   ],
+   "age60plus": [
+    -0.06,
+    -3.41,
+    0.0006613132696844504
+   ],
+   "ln_density": [
+    -0.551,
+    -17.33,
+    2.772013239755536e-67
+   ],
+   "north_east": [
+    0.249,
+    1.88,
+    0.05958831159997597
+   ],
+   "lambda": [
+    0.837,
+    26.31,
+    1.4596169757449628e-152
+   ]
+  },
+  "pr2": 0.612,
+  "aic": 364.4
+ },
+ "ml_err_excl_imputed": {
+  "CONSTANT": [
+   3.469,
+   9.78,
+   1.3287916793559532e-22
+  ],
+  "no_schooling": [
+   0.053,
+   3.23,
+   0.001257946465459582
+  ],
+  "unemployment": [
+   0.025,
+   2.91,
+   0.003593845992511219
+  ],
+  "age60plus": [
+   -0.053,
+   -2.9,
+   0.003776225572986384
+  ],
+  "ln_density": [
+   -0.55,
+   -17.08,
+   2.1689915128372084e-65
+  ],
+  "north_east": [
+   0.265,
+   2.01,
+   0.04468237240903316
+  ],
+  "lambda": [
+   0.825,
+   24.64,
+   4.683644431783292e-134
+  ]
+ },
+ "moran_lag_resid": [
+  0.144,
+  0.001
+ ],
+ "moran_err_resid": [
+  -0.066,
+  0.036
+ ],
+ "lag_rho": 0.59,
+ "lag_multiplier": 2.44,
+ "gwr_bw": 35,
+ "gwr_aicc": 352.0,
+ "gwr_r2": 0.921,
+ "gwr_adj_r2": 0.892,
+ "ols_std_aicc": 636.9,
+ "gwr_const": {
+  "min": -1.397,
+  "median": -0.166,
+  "max": 0.555,
+  "pct_sig": 3.6
+ },
+ "gwr_no_schooling": {
+  "min": -2.753,
+  "median": 0.172,
+  "max": 0.931,
+  "pct_sig": 19.0
+ },
+ "gwr_unemployment": {
+  "min": -0.541,
+  "median": 0.05,
+  "max": 0.53,
+  "pct_sig": 6.3
+ },
+ "gwr_age60plus": {
+  "min": -1.058,
+  "median": -0.059,
+  "max": 0.652,
+  "pct_sig": 10.0
+ },
+ "gwr_ln_density": {
+  "min": -1.458,
+  "median": -0.501,
+  "max": 0.269,
+  "pct_sig": 45.3
+ },
+ "gwr_local_cn_max": 26.8,
+ "gwr_pct_cn_over30": 0.0,
+ "gwr_mc_note": {},
+ "gwr_edu_strongest_districts": {
+  "Anuradhapura": 11,
+  "Kurunegala": 11,
+  "Ampara": 7,
+  "Polonnaruwa": 1
+ },
+ "gwr_edu_weakest_districts": {
+  "Jaffna": 9,
+  "Mullaitivu": 6,
+  "Vavuniya": 4,
+  "Mannar": 4
+ },
+ "gwr_local_r2_range": [
+  0.53,
+  0.97
+ ],
+ "gwr_excl_imputed": {
+  "n": 326,
+  "bw": 35,
+  "north_mean_b_edu": -1.38,
+  "rest_mean_b_edu": 0.22,
+  "north_sig_negative": 19,
+  "north_n": 31
+ },
+ "gwr_full_north_mean_b_edu": -1.18,
+ "gwr_full_north_sig_negative": 14,
+ "gwr_edu_sig_positive_n": 44,
+ "gwr_edu_sig_negative_n": 19,
+ "gwr_edu_sig_positive_by_province": {
+  "Eastern": 32,
+  "North Central": 6,
+  "Uva": 3,
+  "North Western": 2,
+  "Southern": 1
+ },
+ "gwr_edu_sig_positive_by_district": {
+  "Ampara": 18,
+  "Batticaloa": 11,
+  "Polonnaruwa": 6,
+  "Trincomalee": 3,
+  "Moneragala": 3,
+  "Kurunegala": 2,
+  "Hambantota": 1
+ },
+ "local_r2_lowest_districts": {
+  "Trincomalee": 0.74,
+  "Anuradhapura": 0.75,
+  "Ratnapura": 0.75,
+  "Nuwara Eliya": 0.79
+ },
+ "local_r2_highest_districts": {
+  "Gampaha": 0.94,
+  "Kalutara": 0.93,
+  "Kandy": 0.92,
+  "Matale": 0.89
+ },
+ "gwr_bw_sensitivity": {
+  "26": {
+   "aicc": 390.1,
+   "north_mean_b_edu": -0.86,
+   "north_sig_negative": 13,
+   "north_n": 34,
+   "sig_positive_n": 27,
+   "sig_positive_eastern": 22
+  },
+  "35": {
+   "aicc": 352.0,
+   "north_mean_b_edu": -1.18,
+   "north_sig_negative": 14,
+   "north_n": 34,
+   "sig_positive_n": 44,
+   "sig_positive_eastern": 32
+  },
+  "52": {
+   "aicc": 381.5,
+   "north_mean_b_edu": -1.96,
+   "north_sig_negative": 34,
+   "north_n": 34,
+   "sig_positive_n": 57,
+   "sig_positive_eastern": 39
+  }
+ },
+ "gwr_param_sd": {
+  "const": 0.277,
+  "no_schooling": 0.531,
+  "unemployment": 0.16,
+  "age60plus": 0.253,
+  "ln_density": 0.245
+ }
+}
